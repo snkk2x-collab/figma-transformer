@@ -15,6 +15,9 @@
         "url": "https://github.com/braposo/figma-transformer.git"
     },
     "homepage": "https://github.com/braposo/figma-transformer#readme",
+    "bugs": {
+        "url": "https://github.com/braposo/figma-transformer/issues"
+    },
     "main": "dist/index.js",
     "module": "dist/figma-transformer.esm.js",
     "typings": "dist/index.d.ts",
